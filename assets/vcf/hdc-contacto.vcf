@@ -1,8 +1,8 @@
 BEGIN:VCARD
 VERSION:3.0
-N:HDC S.A.S.;Contacto;;;;
+N:HDC S.A.S.;;;;;
 FN:HDC Gestión Biomédica
-ORG:HDC S.A.S.;Hospital Continental Digital S.A.S.
+ORG:HDC S.A.S.
 TITLE:Contacto oficial
 TEL;TYPE=WORK,VOICE:+573203478774
 EMAIL;TYPE=WORK,INTERNET:direcciongeneral@hospitalcontinental.com
