@@ -56,7 +56,7 @@
 
   shareButton.addEventListener("click", async () => {
     const shareData = {
-      title: "Dr. Jhon Jairo Mogollón | HDC Gestión Biomédica",
+      title: "Contacto | HDC Gestión Biomédica",
       text: "Tarjeta digital de contacto de HDC Gestión Biomédica.",
       url: window.location.href,
     };
